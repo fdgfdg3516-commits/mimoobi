@@ -80,7 +80,7 @@ ul{list-style:none}
 .hero__sub{margin-top:14px;font-size:17px;color:var(--muted);text-shadow:0 1px 10px rgba(0,0,0,.85)}
 .hero__btns{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:440px}
 .hero__facts{margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--muted)}
-.hero__facts a{display:inline-flex;align-items:center;min-height:32px}
+.hero__facts a{display:inline-block;padding:4px 0;line-height:1.7}
 
 /* 섹션 공통 */
 .sec{padding:72px 0}
@@ -268,7 +268,7 @@ ul{list-style:none}
         <a class="btn btn--light" href="https://m.booking.naver.com/booking/6/bizes/1256629?area=mimoobi_home_hero" target="_blank" rel="noopener" data-copy="home-btn-naver">네이버로 예약하기</a>
       </div>
       <p class="hero__facts enter d3">
-        <a class="ulink" href="#hours">평일 11:00~21:00 · 수요일 휴무</a>
+        <a class="ulink" href="#hours"><span class="nw">월·화·목·금 11:00~21:00</span>&nbsp;· <span class="nw">토·일 10:30~21:00</span>&nbsp;· <span class="nw">수요일 휴무</span></a>
         <a class="ulink" href="#visit">경의로 461 1층</a>
       </p>
     </div>
@@ -393,8 +393,9 @@ ul{list-style:none}
         <p class="sec__lead" data-copy="home-hours-lead">오후 3시~5시는 쉬는 시간, 수요일은 휴무예요</p>
       </div>
       <ul class="rows">
-        <li><span class="rows__k" data-copy="notes-hours-k">평일 영업</span><span class="rows__v" data-copy="notes-hours-v">11:00~21:00<small>브레이크 15:00~17:00</small></span></li>
-        <li><span class="rows__k" data-copy="notes-last-k">주문 마감</span><span class="rows__v" data-copy="notes-last-v">20:20</span></li>
+        <li><span class="rows__k" data-copy="notes-hours-k">월·화·목·금</span><span class="rows__v" data-copy="notes-hours-v">11:00~21:00<small>브레이크 15:00~17:00</small></span></li>
+        <li><span class="rows__k" data-copy="notes-hours-k2">토·일</span><span class="rows__v" data-copy="notes-hours-v2">10:30~21:00</span></li>
+        <li><span class="rows__k" data-copy="notes-last-k">주문 마감</span><span class="rows__v" data-copy="notes-last-v">20:30</span></li>
         <li><span class="rows__k" data-copy="notes-closed-k">휴무</span><span class="rows__v" data-copy="notes-closed-v">매주 수요일</span></li>
       </ul>
     </div>
