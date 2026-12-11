@@ -10,7 +10,8 @@ from fontTools import subset
 from fontTools.varLib import instancer
 
 src, pv, ns, out = sys.argv[1:5]
-serif_text = sys.argv[5] if len(sys.argv) > 5 else ''
+import os
+serif_text = sys.argv[5] if len(sys.argv) > 5 else open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'serif_chars.txt'), encoding='utf-8').read()  # 명조로 쓰는 글자(h1·로고·가격 한자·See you soon·바닥글 이름). 바꾸면 이 파일도 고친다
 text = html.unescape(open(src, encoding='utf-8').read())
 ascii_ = ''.join(chr(c) for c in range(0x20, 0x7f))
 extra = '·…‘’“”–—•※→←↑↓○●□■△▲▽▼◇◆★☆♡♥✓✔×₩、。「」『』（）〈〉《》〔〕 '
