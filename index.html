@@ -110,6 +110,7 @@ h2{font-size:clamp(24px,6.4vw,38px)}
 .drawer.open{opacity:1;visibility:visible}
 .drawer nav a{display:block;flex:none;font-family:var(--serif);font-weight:300;font-size:26px;padding:10px 0}
 .drawer .close{position:absolute;top:12px;right:var(--side)}
+@media (max-height:500px){.drawer{padding-top:12px;padding-bottom:12px}.drawer nav a{padding:4px 0}}
 
 /* 한 화면 = 그림 한 장 + 제목 한 줄 + 설명 한 줄 */
 .scene{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:96px 0}
