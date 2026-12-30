@@ -113,7 +113,167 @@ section{position:relative}.in{position:relative;z-index:1;padding:0 16px;max-wid
 .st .big,.st .num,.st .why,.st .ask,.st .call,.st .course,.st .dish{padding-top:92px}
 .st.flat .pin{position:relative;top:0}
 @media(min-width:900px){.st main>*+*{border-radius:32px 32px 0 0}.st .big,.st .num,.st .why,.st .ask,.st .call,.st .course,.st .dish{padding-top:124px}}
-</style></head>
+
+/* 켄 번스: 첫 화면 사진만. 구역에 덮여 안 보이면 멈춤 */
+.hero .bg img{transform-origin:45% 60%;animation:kb 12s ease-in-out infinite alternate}
+.hero.off .bg img{animation-play-state:paused}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+@media(prefers-reduced-motion:reduce){.hero .bg img{animation:none}}
+/* 스크롤 스파이 */
+.top nav a[aria-current],.m a[aria-current]{color:var(--a)}
+</style><script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "룸은 어떻게 예약하나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네이버 예약에서 작은 룸이나 큰 룸을 골라 주세요. 작은 룸에는 7명, 큰 룸에는 12명까지 앉으실 수 있습니다. 「방문 예약」을 고르시면 룸이 아니라 홀 자리로 잡힙니다. 예약금은 3만 원이고, 계산하실 때 그만큼 빼 드립니다. 전화 070-4277-8880으로도 예약을 받습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "룸에서는 코스만 시켜야 하나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "아닙니다. 룸에서도 단품으로 드실 수 있고, 메뉴는 오셔서 고르셔도 됩니다. 음식과 술, 음료를 모두 더해 룸 최소 이용 금액만 채워 주세요."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "룸은 얼마 동안 쓸 수 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "이용 시간은 2시간 30분입니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "예약금은 어떻게 되나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "예약금은 3만 원이고, 계산하실 때 그만큼 빼 드립니다. 하루 전까지 취소하시면 전액 돌려 드립니다. 당일에 취소하시면 돌려 드리지 않습니다. 목요일 예약을 전화로 취소하실 때는 화요일까지 연락해 주세요. 쉬는 수요일에는 전화를 받지 않습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "유아의자가 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "유아의자를 준비해 두었습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "기저귀 교환대가 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "죄송하지만 기저귀 교환대는 없습니다. 유아의자는 있습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "유모차를 가지고 들어가도 되나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 룸과 홀 모두 유모차를 가지고 들어오셔도 됩니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "주차는 어떻게 하나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "오시기 전에 070-4277-8880으로 전화해 주시면 주차할 곳을 안내해 드리겠습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "공휴일에도 여나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 설 당일과 추석 당일만 빼고 공휴일에도 문을 엽니다. 공휴일이 수요일이어도 엽니다. 오전 10시 30분부터 밤 9시까지이고, 쉬는 시간은 없습니다. 주문은 저녁 8시 20분까지 받고, 메뉴는 주말과 같습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "주말에도 점심 한상이 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 토요일과 일요일, 공휴일에 있습니다. 2인 이상, 오후 3시까지 주문하실 수 있습니다. A 1인 24,000원: 게살스프, 딤섬 2종, 칠리새우 2개, 탕수육, 식사 B 1인 27,000원: 게살스프, 딤섬 2종, 팔보채, 크림새우 2개, 식사 C 1인 37,000원: 게살스프, 딤섬 2종, 유산슬, 어향동고, 탕수육, 식사 식사는 짜장, 짬뽕, 볶음밥 중에서 고르시면 됩니다. A한상에서 볶음밥을 고르시면 한 그릇에 2,000원이 추가됩니다. B, C한상은 볶음밥도 추가 금액이 없습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "평일에도 주말 한상을 먹을 수 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 월·화·목·금 점심에도 해 드립니다. 두 분부터, 오후 3시까지 주문하실 수 있습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "주말 점심에도 저녁 코스를 먹을 수 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "無(무) 코스는 주말 점심에도 드실 수 있습니다. 1인 55,000원이고 2인부터 주문됩니다. 美(미)와 比(비) 코스는 070-4277-8880으로 먼저 물어봐 주세요."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "혼자 가도 되나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 1인석이 있어 혼자 오셔도 됩니다. 면과 밥은 한 그릇씩 주문하실 수 있습니다. 점심 한상과 코스는 2인부터입니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "포장되나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 전화로 주문하고 매장에서 받아 가시면 됩니다. 070-4277-8880으로 메뉴와 오실 시간을 말씀해 주세요."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "케이크를 가져가도 되나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 가져오셔도 됩니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "술을 가져가도 되나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "와인과 고량주는 가져오실 수 있고, 한 병에 30,000원을 받습니다. 다른 술은 070-4277-8880으로 먼저 물어봐 주세요."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "반려동물과 함께 갈 수 있나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "죄송하지만 매장에 반려동물을 데리고 들어오실 수 없습니다."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "지역화폐나 네이버페이로 결제되나요?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "네, 지역화폐(카드형)와 네이버페이도 받습니다."
+   }
+  }
+ ]
+}
+</script>
+</head>
 <body><a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="top"><a class="logo" href="#main"><span class="zh" lang="zh">美无比</span>미무비중식</a><nav aria-label="메뉴"><a href="#room">룸 예약</a><a href="#price">메뉴와 가격</a><a href="#course">저녁 코스</a><a href="#lunch">점심 한상</a><a href="#faq">자주 묻는 질문</a><a href="#visit">오시는 길</a></nav><details class="m"><summary aria-label="메뉴 열기"><i></i><i></i></summary><div><a href="#room">룸 예약</a><a href="#price">메뉴와 가격</a><a href="#course">저녁 코스</a><a href="#lunch">점심 한상</a><a href="#faq">자주 묻는 질문</a><a href="#visit">오시는 길</a></div></details></header>
 <main id="main">
@@ -134,7 +294,7 @@ section{position:relative}.in{position:relative;z-index:1;padding:0 16px;max-wid
 <section class="lunch dish"><div class="in"><div><h2>탕수육부터 전가복까지,<br><em>대표 메뉴</em></h2></div><div class="two"><figure><div><img src="images/gold-chili-jungsaeu.webp" alt="흰 접시에 담긴 칠리중새우" data-copy="alt-chili" loading="lazy" decoding="async"></div><figcaption>칠리중새우</figcaption></figure><figure><div><img src="images/gold-wangsaeu-tangmyeon.webp" alt="새우와 채소가 올라간 왕새우탕면" data-copy="alt-wangsaeu" loading="lazy" decoding="async"></div><figcaption>왕새우탕면</figcaption></figure></div><dl class="p"><div><dt>탕수육(소)</dt><dd>20,000원</dd></div><div><dt>유린기</dt><dd>38,000원</dd></div><div><dt>팔보채(중)</dt><dd>58,000원</dd></div><div><dt>전가복(중)</dt><dd>83,000원</dd></div><div><dt>왕새우탕면</dt><dd>15,000원</dd></div><div><dt>간짜장+후라이</dt><dd>12,000원</dd></div></dl></div></section>
 <section class="lunch" id="lunch"><div class="in"><div><h2>월·화·목·금 점심에는<br><em>한상</em>으로 드실 수 있습니다</h2><p>오후 3시까지, 2인 이상, <b>1인 16,000원부터</b> <span style="white-space:nowrap">(공휴일 제외)</span><br>토·일요일과 공휴일에는 <a class="to" href="#weekend">주말 한상</a>이 1인 24,000원부터 나갑니다.</p></div><div class="set"><div><h3>점심 한상 A<span>16,000원</span></h3><p>탕수육, 칠리새우 2P, 식사</p></div><div><h3>점심 한상 B<span>21,000원</span></h3><p>춘권, 유산슬, 탕수육, 고추잡채 & 꽃빵, 식사</p></div><div><h3>점심 한상 C<span>33,000원</span></h3><p>춘권, 어향동고, 유린기, 탕수육, 식사</p></div><p class="rice" data-copy="lunch-rice">월·화·목·금 한상의 볶음밥은 한&nbsp;그릇에 2,000원이 추가됩니다.</p></div></div></section>
 
-<section class="faq" id="faq"><div class="in"><h2>자주 묻는 질문</h2><div class="fb"><details><summary>Q. 룸은 얼마 동안 쓸 수 있나요?</summary><p>이용 시간은 2시간 30분입니다.</p></details><details><summary>Q. 예약금은 어떻게 되나요?</summary><p>예약금은 3만 원이고, 계산하실 때 그만큼 빼 드립니다. 하루 전까지 취소하시면 전액 돌려 드립니다. 당일에 취소하시면 돌려 드리지 않습니다.</p></details><details><summary>Q. 유아의자가 있나요?</summary><p>유아의자를 준비해 두었습니다.</p></details><details id=weekend><summary>Q. 주말에도 점심 한상이 있나요?</summary><p>네, 토요일과 일요일, 공휴일에 있습니다.<br>2인 이상, 오후 3시까지 주문하실 수 있습니다.<br>A 1인 24,000원: 게살스프, 딤섬 2종, 칠리새우 2개, 탕수육, 식사<br>B 1인 27,000원: 게살스프, 딤섬 2종, 팔보채, 크림새우 2개, 식사<br>C 1인 37,000원: 게살스프, 딤섬 2종, 유산슬, 어향동고, 탕수육, 식사<br>식사는 짜장, 짬뽕, 볶음밥 중에서 고르시면 됩니다.<br>A한상에서 볶음밥을 고르시면 한 그릇에 2,000원이 추가됩니다. B, C한상은 볶음밥도 추가 금액이 없습니다.</p></details><details><summary>Q. 어떤 결제가 되나요?</summary><p>지역화폐(카드형)와 네이버페이로 결제하실 수 있습니다.</p></details><details><summary>Q. 주차는 어떻게 하나요?</summary><p>오시기 전에 070-4277-8880으로 전화해 주시면 주차할 곳을 안내해 드리겠습니다.</p></details></div></div></section></div>
+<section class="faq" id="faq"><div class="in"><h2>자주 묻는 질문</h2><div class="fb"><details><summary>Q. 룸은 어떻게 예약하나요?</summary><p>네이버 예약에서 작은 룸이나 큰 룸을 골라 주세요.<br>작은 룸에는 7명, 큰 룸에는 12명까지 앉으실 수 있습니다.<br>「방문 예약」을 고르시면 룸이 아니라 홀 자리로 잡힙니다.<br>예약금은 3만 원이고, 계산하실 때 그만큼 빼 드립니다.<br>전화 070-4277-8880으로도 예약을 받습니다.</p></details><details><summary>Q. 룸에서는 코스만 시켜야 하나요?</summary><p>아닙니다. 룸에서도 단품으로 드실 수 있고, 메뉴는 오셔서 고르셔도 됩니다.<br>음식과 술, 음료를 모두 더해 룸 최소 이용 금액만 채워 주세요.</p></details><details><summary>Q. 룸은 얼마 동안 쓸 수 있나요?</summary><p>이용 시간은 2시간 30분입니다.</p></details><details><summary>Q. 예약금은 어떻게 되나요?</summary><p>예약금은 3만 원이고, 계산하실 때 그만큼 빼 드립니다. 하루 전까지 취소하시면 전액 돌려 드립니다. 당일에 취소하시면 돌려 드리지 않습니다. 목요일 예약을 전화로 취소하실 때는 화요일까지 연락해 주세요. 쉬는 수요일에는 전화를 받지 않습니다.</p></details><details><summary>Q. 유아의자가 있나요?</summary><p>유아의자를 준비해 두었습니다.</p></details><details><summary>Q. 기저귀 교환대가 있나요?</summary><p>죄송하지만 기저귀 교환대는 없습니다. 유아의자는 있습니다.</p></details><details><summary>Q. 유모차를 가지고 들어가도 되나요?</summary><p>네, 룸과 홀 모두 유모차를 가지고 들어오셔도 됩니다.</p></details><details><summary>Q. 주차는 어떻게 하나요?</summary><p>오시기 전에 070-4277-8880으로 전화해 주시면 주차할 곳을 안내해 드리겠습니다.</p></details><details><summary>Q. 공휴일에도 여나요?</summary><p>네, 설 당일과 추석 당일만 빼고 공휴일에도 문을 엽니다.<br>공휴일이 수요일이어도 엽니다.<br>오전 10시 30분부터 밤 9시까지이고, 쉬는 시간은 없습니다.<br>주문은 저녁 8시 20분까지 받고, 메뉴는 주말과 같습니다.</p></details><details id=weekend><summary>Q. 주말에도 점심 한상이 있나요?</summary><p>네, 토요일과 일요일, 공휴일에 있습니다.<br>2인 이상, 오후 3시까지 주문하실 수 있습니다.<br>A 1인 24,000원: 게살스프, 딤섬 2종, 칠리새우 2개, 탕수육, 식사<br>B 1인 27,000원: 게살스프, 딤섬 2종, 팔보채, 크림새우 2개, 식사<br>C 1인 37,000원: 게살스프, 딤섬 2종, 유산슬, 어향동고, 탕수육, 식사<br>식사는 짜장, 짬뽕, 볶음밥 중에서 고르시면 됩니다.<br>A한상에서 볶음밥을 고르시면 한 그릇에 2,000원이 추가됩니다. B, C한상은 볶음밥도 추가 금액이 없습니다.</p></details><details><summary>Q. 평일에도 주말 한상을 먹을 수 있나요?</summary><p>네, 월·화·목·금 점심에도 해 드립니다. 두 분부터, 오후 3시까지 주문하실 수 있습니다.</p></details><details><summary>Q. 주말 점심에도 저녁 코스를 먹을 수 있나요?</summary><p><span class="zh" lang="zh">無</span>(무) 코스는 주말 점심에도 드실 수 있습니다. 1인 55,000원이고 2인부터 주문됩니다.<br><span class="zh" lang="zh">美</span>(미)와 <span class="zh" lang="zh">比</span>(비) 코스는 070-4277-8880으로 먼저 물어봐 주세요.</p></details><details><summary>Q. 혼자 가도 되나요?</summary><p>네, 1인석이 있어 혼자 오셔도 됩니다. 면과 밥은 한 그릇씩 주문하실 수 있습니다.<br>점심 한상과 코스는 2인부터입니다.</p></details><details><summary>Q. 포장되나요?</summary><p>네, 전화로 주문하고 매장에서 받아 가시면 됩니다.<br>070-4277-8880으로 메뉴와 오실 시간을 말씀해 주세요.</p></details><details><summary>Q. 케이크를 가져가도 되나요?</summary><p>네, 가져오셔도 됩니다.</p></details><details><summary>Q. 술을 가져가도 되나요?</summary><p>와인과 고량주는 가져오실 수 있고, 한 병에 30,000원을 받습니다.<br>다른 술은 070-4277-8880으로 먼저 물어봐 주세요.</p></details><details><summary>Q. 반려동물과 함께 갈 수 있나요?</summary><p>죄송하지만 매장에 반려동물을 데리고 들어오실 수 없습니다.</p></details><details><summary>Q. 지역화폐나 네이버페이로 결제되나요?</summary><p>네, 지역화폐(카드형)와 네이버페이도 받습니다.</p></details></div></div></section></div>
 
 <section class="end" id="visit"><div class="in"><h2><em>풍산역 1번 출구</em>에서<br>도보 약 7분</h2><dl><div><dt>주소</dt><dd>경기 고양시 일산동구 경의로 461 1층<br>헬렌스타인과 같은 건물 1층</dd></div><div><dt>월·화·목·금</dt><dd>11:00–21:00<br>브레이크 15:00–17:00</dd></div><div><dt>토·일·공휴일</dt><dd>10:30–21:00</dd></div><div><dt>주문 마감</dt><dd>20:20</dd></div><div><dt>쉬는 날</dt><dd>매주 수요일(공휴일은 영업)<br>설·추석 당일</dd></div><div><dt>전화</dt><dd><a href="tel:07042778880" style="display:inline-block;padding:13px 0;margin:-13px 0">070-4277-8880</a></dd></div></dl><figure class="mp"><img src="images/gold-map.webp" width="900" height="800" alt="풍산역 근처 길과 가게 자리를 표시한 지도" data-copy="alt-map" loading="lazy" decoding="async"><figcaption>© OpenStreetMap contributors</figcaption></figure><a class="map" href="https://naver.me/GoD7iiZo" target="_blank" rel="noopener">네이버 지도로 보기</a><p class="ln"><a href="https://m.place.naver.com/restaurant/1145448705/review/visitor" target="_blank" rel="noopener" data-copy="foot-review">네이버 리뷰 보기</a><a href="https://talk.naver.com/w3ghgr6?frm=mnmb" target="_blank" rel="noopener" data-copy="foot-talk">네이버 톡톡으로 문의하기</a><a href="https://www.instagram.com/mi_moo_bi/" target="_blank" rel="noopener" data-copy="foot-insta">인스타그램 @mi_moo_bi</a></p><small><span class="zh" lang="zh">美无比</span> 맛과 멋을 견줄 수 없다는 뜻입니다.<br>© 2026 미무비중식</small></div></section></main>
 <div class="bar"><a href="tel:07042778880"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h3l1.5 4.5-2 1.5a11 11 0 0 0 5.500 5.500l1.500-2 4.500 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg>전화하기</a><a href="https://m.booking.naver.com/booking/6/bizes/1256629" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.600" stroke-linejoin="round" aria-hidden="true"><path d="M4 6.5h16v13H4zM4 10.5h16M8.5 4v4M15.5 4v4"/></svg>네이버 예약</a></div>
@@ -154,4 +314,11 @@ document.addEventListener('click',v=>{const a=v.target.closest('a[href^="#"]');i
 addEventListener('load',()=>go(location.hash,'instant'));addEventListener('hashchange',()=>go(location.hash,'instant'));
 // 키보드로 옮긴 자리가 덮여 있으면 보이게 함
 M.addEventListener('focusin',v=>{const e=v.target;if(e==M||!e.matches('a,summary,.cards')||!e.matches(':focus-visible')||!R.classList.contains('st'))return;const r=e.getBoundingClientRect(),t=document.elementFromPoint(r.left+Math.min(r.width,innerWidth)/2,r.top+r.height/2);if(!t||!e.contains(t))scrollTo({top:Math.max(0,at(e)-innerHeight/4),behavior:'instant'})});
-})()</script></body></html>
+})()</script><script>(()=>{const M=document.getElementById('main'),h=document.getElementById('top');
+// 첫 화면 구역은 sticky 라 덮여도 '보임'으로 잡힘. 그래서 문서의 첫 화면 자리에 둔 빈 표식을 지켜봄
+if('IntersectionObserver' in window){const v=document.createElement('div');v.setAttribute('aria-hidden','true');v.style.cssText='position:absolute;top:0;left:0;width:1px;height:100vh;height:100svh;min-height:600px;visibility:hidden;pointer-events:none';document.body.append(v);new IntersectionObserver(e=>h.classList.toggle('off',!e[e.length-1].isIntersecting)).observe(v)}
+// 스크롤 스파이: 화면 40% 높이를 덮고 있는(가장 뒤에 그려진) 구역이 지금 구역. 메뉴에 없는 구역은 바로 앞 메뉴 구역에 붙음
+const S=[...M.querySelectorAll('section')],A=[...document.querySelectorAll('.top a[href^="#"]:not(.logo)')],K={price:'price',room:'room',book:'room',course:'course',lunch:'lunch',faq:'faq',visit:'visit'};
+let now,wait=0;const spy=()=>{wait=0;const y=innerHeight*.4;let k='';for(const e of S){if(e.getBoundingClientRect().top>y)continue;if(e.classList.contains('dish'))k='price';else if(K[e.id])k=K[e.id]}
+if(k===now)return;now=k;A.forEach(a=>a.hash==='#'+k?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))};
+const ask=()=>{wait||(wait=requestAnimationFrame(spy))};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask,{passive:true});addEventListener('load',ask);spy()})()</script></body></html>
