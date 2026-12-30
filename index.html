@@ -130,6 +130,24 @@ section{position:relative}.in{position:relative;z-index:1;padding:0 16px;max-wid
 @media(-webkit-min-device-pixel-ratio:3.05),(min-resolution:3.05dppx){.dish .two{max-width:373px}}
 @media(-webkit-min-device-pixel-ratio:3.55),(min-resolution:3.55dppx){.dish .two{max-width:328px}}
 @media(min-width:900px){.dish.lunch .in{grid-template-rows:auto 1fr}.dish.lunch dl{align-self:start}}
+/* 새해 인사 창 (2027-01-10 밤 12시까지, 한국 시각). 뒤 화면은 잠그고 스크롤바 자리는 남겨 안 밀리게 함 */
+html.nyo{overflow:hidden}html.nyg{scrollbar-gutter:stable}
+#ny{position:fixed;inset:auto 0 0;margin:0 auto;width:100%;max-width:none;max-height:none;border:0;padding:0;background:#141210;color:#fff;border-radius:22px 22px 0 0;overflow:hidden;letter-spacing:-.03em;box-shadow:0 -1px 0 rgba(220,191,134,.45),0 -20px 60px rgba(0,0,0,.6)}
+#ny::backdrop{background:rgba(0,0,0,.5)}#ny:focus{outline:0}
+#ny[open]{animation:ny .42s cubic-bezier(.2,.8,.2,1)}@keyframes ny{from{transform:translateY(60px);opacity:0}}
+#ny .sc{max-height:100vh;max-height:100dvh;overflow:auto;overscroll-behavior:contain;padding-bottom:env(safe-area-inset-bottom)}
+#ny .x{position:absolute;right:10px;top:10px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;padding-bottom:4px;font:400 26px/1 P,sans-serif;cursor:pointer;z-index:2}
+#ny .p{height:132px;position:relative;background:radial-gradient(130% 120% at 50% 112%,#c99a4e 0,#7a4a22 26%,#2c1a10 56%,#141210 82%);padding-top:26px;text-align:center;font:500 74px/80px H,serif;letter-spacing:.04em;color:#f3dfb4}
+#ny .p:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,#141210)}
+#ny .t{padding:0 24px 8px;text-align:center}
+#ny h2{font-size:27px;line-height:36px;margin-top:4px;letter-spacing:-.03em}#ny p{font-size:16px;line-height:25px;color:#e2ddd5;margin-top:10px}
+#ny .o{margin-top:16px;padding:12px 0;border-top:1px solid rgba(220,191,134,.28);border-bottom:1px solid rgba(220,191,134,.28);font-size:15px;line-height:23px}#ny .o b{color:var(--a)}
+#ny .g2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+#ny .go{display:grid;place-items:center;align-content:center;height:60px;border-radius:12px;background:var(--a);color:#17130c;font-weight:700;font-size:17px;line-height:22px}#ny small{font-size:13px;font-weight:600;line-height:18px}
+#ny .no{display:block;margin:2px auto 0;min-height:46px;padding:0 16px;border:0;background:none;color:#b9b2a7;font:inherit;font-size:14px;cursor:pointer}
+@media(min-width:760px){#ny{inset:0;margin:auto;width:420px;height:fit-content;border-radius:20px}#ny .p{height:150px}}
+@media(max-height:520px) and (min-width:560px){#ny{inset:0;margin:auto;width:min(720px,100% - 24px);height:fit-content;border-radius:20px}#ny .p{height:104px;padding-top:14px;font-size:60px;line-height:72px}#ny .t{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;align-items:center;padding-bottom:10px}#ny h2{font-size:25px}#ny .o,#ny .g2{margin-top:8px}#ny .o{font-size:14px}}
+@media(prefers-reduced-motion:reduce){#ny[open]{animation:none}}
 </style><script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -330,4 +348,23 @@ if('IntersectionObserver' in window){const v=document.createElement('div');v.set
 const S=[...M.querySelectorAll('section')],A=[...document.querySelectorAll('.top a[href^="#"]:not(.logo)')],K={price:'price',room:'room',book:'room',course:'course',lunch:'lunch',faq:'faq',visit:'visit'};
 let now,wait=0;const spy=()=>{wait=0;const y=innerHeight*.4;let k='';for(const e of S){if(e.getBoundingClientRect().top>y)continue;if(e.classList.contains('dish'))k='price';else if(K[e.id])k=K[e.id]}
 if(k===now)return;now=k;A.forEach(a=>a.hash==='#'+k?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))};
-const ask=()=>{wait||(wait=requestAnimationFrame(spy))};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask,{passive:true});addEventListener('load',ask);spy()})()</script></body></html>
+const ask=()=>{wait||(wait=requestAnimationFrame(spy))};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask,{passive:true});addEventListener('load',ask);spy()})()</script><dialog id="ny" tabindex="-1" autofocus aria-labelledby="nyt"><button class="x" type="button" aria-label="닫기">×</button><div class="sc"><div class="p" aria-hidden="true">2027</div><div class="t"><div><h2 id="nyt">새해 복 많이 받으세요</h2><p>2027년 첫 가족 모임은<br>한 팀씩 쓰는 룸에서 하세요.</p></div><div><div class="o"><b>1월 1일(금)에도 문을 엽니다</b><br>오전 10시 30분~밤 9시, 주문은 저녁 8시 20분까지</div><div class="o" hidden><b>1월에는 수요일만 쉽니다</b><br>토·일 오전 10시 30분~밤 9시, 쉬는 시간 없음</div><div class="g2"><a class="go" href="https://m.booking.naver.com/booking/6/bizes/1256629/items/8199758" target="_blank" rel="noopener"><span>작은 룸 예약</span><small>7명까지</small></a><a class="go" href="https://m.booking.naver.com/booking/6/bizes/1256629/items/8188956" target="_blank" rel="noopener"><span>큰 룸 예약</span><small>12명까지</small></a></div><button class="no" type="button">오늘 하루 보지 않기</button></div></div></div></dialog>
+<script>(()=>{const d=document.getElementById('ny'),R=document.documentElement,now=()=>Date.now();
+// 시각은 모두 한국 시각을 UTC 로 바꾼 값이라 손님 기기 시간대와 상관없음. 시작 2026-12-31 00:00, 끝 2027-01-11 00:00, 1월 1일 두 줄은 2027-01-01 21:00 부터 1월 두 줄로 바뀜
+const A=Date.UTC(2026,11,30,15),Z=Date.UTC(2027,0,10,15),N=Date.UTC(2027,0,1,12),day=()=>new Date(now()+324e5).toISOString().slice(0,10);
+// 저장이 막힌 브라우저에서는 읽기도 쓰기도 조용히 넘어감
+const get=s=>{try{return window[s].getItem('ny')}catch(e){}},put=(s,v)=>{try{window[s].setItem('ny',v)}catch(e){}};
+if(!d.showModal)return;
+const mine=()=>history.state&&history.state.ny;
+const open=()=>{const t=now();if(location.hash||t<A||t>=Z||get('sessionStorage')||get('localStorage')===day())return;
+d.querySelectorAll('.o').forEach((e,i)=>{e.hidden=i!=(t>=N)});if(innerWidth>R.clientWidth)R.classList.add('nyg');R.classList.add('nyo');d.showModal();d.focus({preventScroll:true});
+// 뒤로 가기로 닫히게 자리를 하나 쌓고, 다른 길로 닫히면 그 자리를 되돌림
+try{mine()||history.pushState({ny:1},'')}catch(e){}};
+d.addEventListener('close',()=>{R.classList.remove('nyo','nyg');put('sessionStorage','1');if(mine())history.back()});
+addEventListener('popstate',()=>{if(d.open&&!mine())d.close()});
+d.querySelector('.x').onclick=()=>d.close();d.querySelector('.no').onclick=()=>{put('localStorage',day());d.close()};
+d.onclick=e=>{if(e.target===d)d.close()};
+const sc=d.querySelector('.sc');d.addEventListener('touchmove',e=>{if(e.touches.length<2&&e.cancelable&&(!sc.contains(e.target)||sc.scrollHeight<=sc.clientHeight))e.preventDefault()},{passive:false});
+// 첫 화면이 다 그려지고 글꼴이 온 뒤에 띄움
+const go=()=>(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(()=>requestAnimationFrame(open),500));
+document.readyState==='complete'?go():addEventListener('load',go)})()</script></body></html>
